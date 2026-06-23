@@ -1,0 +1,29 @@
+﻿{
+    "version":  "2.0.0",
+    "tasks":  [
+                  {
+                      "label":  "build-active-project",
+                      "problemMatcher":  "$msCompile",
+                      "command":  "dotnet",
+                      "args":  [
+                                   "build",
+                                   "${file}",
+                                   "/property:GenerateFullPaths=true",
+                                   "/consoleloggerparameters:NoSummary;ForceNoAlign"
+                               ],
+                      "type":  "process"
+                  },
+                  {
+                      "label":  "build-MyGame225Aris",
+                      "command":  "dotnet",
+                      "type":  "process",
+                      "args":  [
+                                   "build",
+                                   "${workspaceFolder}/src/MyGame225Aris/MyGame225Aris.csproj",
+                                   "/property:GenerateFullPaths=true",
+                                   "/consoleloggerparameters:NoSummary;ForceNoAlign"
+                               ],
+                      "problemMatcher":  ""
+                  }
+              ]
+}

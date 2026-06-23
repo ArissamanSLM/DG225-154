@@ -1,0 +1,18 @@
+﻿{
+    "version":  "0.2.0",
+    "configurations":  [
+                           {
+                               "projectPath":  "${file}",
+                               "request":  "launch",
+                               "name":  "MonoGame: Debug Active Project",
+                               "type":  "dotnet"
+                           },
+                           {
+                               "name":  "Play MyGame225Aris (Debug)",
+                               "type":  "dotnet",
+                               "request":  "launch",
+                               "projectPath":  "${workspaceFolder}/src/MyGame225Aris/MyGame225Aris.csproj",
+                               "preLaunchTask":  "build-MyGame225Aris"
+                           }
+                       ]
+}
